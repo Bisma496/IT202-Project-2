@@ -1,0 +1,12 @@
+
+moving_id,representative_id,client_id,destination_street_number,destination_street_name,destination_city,destination_state,destination_zip,moving_date,total_weight,miles,total_cost
+3001,1001,2001,210,"Broad Street",Newark,NJ,07102,2027-01-15,1500.00,12.00,650.00
+3002,1002,2002,325,"Washington Street","Jersey City",NJ,07302,2027-01-20,1800.00,18.00,780.00
+3003,1003,2003,440,"Main Street",Edison,NJ,08817,2027-02-05,2200.00,25.00,950.00
+3004,1004,2004,550,"George Street","New Brunswick",NJ,08901,2027-02-10,1300.00,15.00,600.00
+3005,1005,2005,615,"State Street",Trenton,NJ,08608,2027-02-18,2500.00,35.00,1150.00
+3006,1006,2006,720,"Hudson Street",Hoboken,NJ,07030,2027-03-01,1700.00,20.00,750.00
+3007,1007,2007,835,"Market Street",Paterson,NJ,07501,2027-03-12,2000.00,28.00,890.00
+3008,1008,2008,940,"Morris Avenue",Elizabeth,NJ,07201,2027-03-20,1400.00,16.00,620.00
+3009,1009,2009,105,"Clifton Avenue",Clifton,NJ,07011,2027-04-05,1900.00,22.00,820.00
+3010,1010,2010,225,"Irving Street",Rahway,NJ,07065,2027-04-15,1600.00,19.00,700.00

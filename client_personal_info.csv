@@ -1,0 +1,13 @@
+
+client_id,street_number,street_name,city,state,zip_code,phone
+2001,101,"Maple Street",Newark,NJ,07102,201-555-0201
+2002,202,"Oak Avenue","Jersey City",NJ,07302,201-555-0202
+2003,303,"Pine Road",Edison,NJ,08817,201-555-0203
+2004,404,"Cedar Lane","New Brunswick",NJ,08901,201-555-0204
+2005,505,"Elm Street",Trenton,NJ,08608,201-555-0205
+2006,606,"Birch Avenue",Hoboken,NJ,07030,201-555-0206
+2007,707,"Willow Road",Paterson,NJ,07501,201-555-0207
+2008,808,"Cherry Street",Elizabeth,NJ,07201,201-555-0208
+2009,909,"Spruce Lane",Clifton,NJ,07011,201-555-0209
+2010,110,"Walnut Avenue",Rahway,NJ,07065,201-555-0210
+2099,325,"Oak Avenue",Edison,NJ,08817,7325550142
